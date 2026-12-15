@@ -1,16 +1,13 @@
-## Hi there 👋
+# Letselevatebiz
+We help local businesses in the US & UK **get found, get booked, and get repeat customers**.
 
-<!--
-**Letselevatebiz/Letselevatebiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌐 **Websites** that turn visitors into calls and bookings
+- 🤖 **AI receptionists & chatbots** that answer enquiries and book appointments 24/7
+- ⚙️ **AI automations** — missed-call text-back, instant lead follow-up, reminders, review requests
+- 🎬 **AI video & content** for social and ads
+- 📍 **Local SEO & Google Business Profile** so you show up in "near me" searches
 
-Here are some ideas to get you started:
+Built for salons & spas, health/beauty clinics, home services, restaurants and other appointment- and lead-driven local businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 **Book a free 20-minute growth audit:** https://letselevatebiz.com/book-a-call/
+✉️ sales@letselevatebiz.com
